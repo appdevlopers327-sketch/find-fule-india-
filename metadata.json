@@ -1,0 +1,6 @@
+{
+  "name": "Fuel Finder India",
+  "description": "Find petrol pumps, diesel pumps, CNG stations, and EV charging stations along your driving route across India.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
